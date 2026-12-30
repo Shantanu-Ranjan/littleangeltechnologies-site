@@ -14,3 +14,6 @@ The studio's public site (GitHub Pages, deploys one to three minutes after a pus
 - `assets/brand/knockout.svg` and `favicon-32.png`: the flat skull, the favicon (`Flat/Transparent/Skull-Icon-Transparent.svg`, `Small/Skull-32.png`); `apple-touch-icon.png` is the on-black skull icon at 180 px.
 - `assets/brand/og-card.jpg`: the 1200 x 630 link-preview card (the crystal Duo logo centred on black, made from `Crystal/On-Black/Duo-Logo.png`). Every page declares it in its Open Graph and Twitter tags with its own title, description and canonical URL, so a shared link unfurls as a card. A new page gets the same block.
 - Store badges keep their own artwork and colours; game screenshots and icons keep the game's palette. Only the studio chrome is purple.
+
+## Phones (2026-12-29)
+- Nothing may reach past the screen edge: iPhone Safari lets the page pan sideways when anything does, whatever `overflow-x: hidden` on `body` says. `html` and `body` carry `overflow-x: clip`, the hero glow and tilts shrink under 560 px, and long links wrap. Before pushing a layout change, measure at 360, 375 and 390 px (a same-origin iframe harness that prints `scrollWidth` and lists elements past the edge; see `mobile_games/docs/learnings.md`, 2026-12-29) and look at the live page in the iPhone Simulator.
